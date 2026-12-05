@@ -1,0 +1,13 @@
+build/
+dist/
+release/
+*.cfg
+out/*_status.txt
+out/lua_probe.txt
+out/owned_pets.txt
+out/live_pose.txt
+out/pet_skills_audit.txt
+out/special.txt
+out/pet.txt
+out/screen.png
+out/*.json
